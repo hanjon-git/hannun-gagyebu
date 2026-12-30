@@ -1,0 +1,15 @@
+{
+ "build": 37,
+ "ver": "0.5.15",
+ "pct": 100,
+ "sha256": "36090da2cb0a62b647675b5c1840c854f4a6d4e6605ecdabf7aa792be1282cc0",
+ "test": [
+  "00001",
+  "50000"
+ ],
+ "revoked": [],
+ "downgrade": false,
+ "stop": false,
+ "rules": null,
+ "summary": "계획 입출금 연결과 월 금액 적용·대시보드 개선, 기타 거래 추천·선택형 자동 연결, 예산 종료일까지 예정 출금 반영을 제공합니다."
+}
